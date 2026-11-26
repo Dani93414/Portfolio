@@ -25,5 +25,8 @@
   function select(id){const p=projects.find(x=>x.id===id);if(!p||p===active)return;active=p;detail.classList.add('is-changing');setTimeout(()=>{renderExplorer();renderDetail();applyCurrentLanguage();detail.classList.remove('is-changing');},reduced?0:190);}
   function applyCurrentLanguage(){window.PortfolioI18n?.applyLanguage(document.documentElement.lang);}
   function open(folder){const requested=typeof folder==='string'?projects.find(p=>p.id===folder):null;if(requested)active=requested;if(dialog.open){if(requested){renderExplorer();renderDetail();applyCurrentLanguage();}return;}folder?.classList?.add('is-opening');setTimeout(()=>folder?.classList?.remove('is-opening'),reduced?0:140);dialog.showModal();renderExplorer();renderDetail();applyCurrentLanguage();requestAnimationFrame(()=>dialog.classList.add('is-open'));}
+  const openFromHash = () => { if (location.hash === '#proyectos') open(); };
+  window.addEventListener('hashchange', openFromHash);
+  openFromHash();
   dialog.querySelector('[data-projects-close]').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>dialog.classList.remove('is-open'));window.ProjectsExplorer={open};
 })();

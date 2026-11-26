@@ -5,7 +5,7 @@ Portfolio multipágina construido con HTML, CSS y JavaScript sin dependencias de
 ## Páginas
 
 - `index.html`: presentación, experiencia, formación, proyectos, motivaciones, currículum y contacto.
-- `proyectos.html`: todos los repositorios, filtros, búsqueda y fichas detalladas.
+- Explorador de proyectos integrado en `index.html`.
 - `valoinsight.html`: caso de estudio completo del proyecto principal.
 - `curriculum.html`: currículum web imprimible.
 
@@ -25,12 +25,6 @@ La información central de proyectos y enlaces se encuentra en:
 assets/js/data.js
 ```
 
-La lista exacta de contenidos pendientes está en:
-
-```text
-docs/CONTENT_PENDING.md
-```
-
 Los pasos de despliegue están en:
 
 ```text
@@ -42,7 +36,7 @@ docs/DEPLOY.md
 - Responsive para móvil, tableta y escritorio.
 - Animaciones de entrada respetando `prefers-reduced-motion`.
 - Modo claro y oscuro persistente.
-- Filtros y búsqueda de proyectos.
+- Explorador interactivo de proyectos.
 - Modales accesibles con información de cada repositorio.
 - Datos de GitHub con fallback local.
 - Formulario de contacto sin almacenamiento externo.
